@@ -124,7 +124,7 @@ elif page == "Market Mapping":
 
 # --- Page 3: Segmentation ---
 elif page == "Segmentation":
-    st.title("Market Segmentation Analysis (AI-Driven)")
+    st.title("Market Segmentation Analysis")
     st.markdown("---")
     
     #Scaling methods
